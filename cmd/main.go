@@ -13,9 +13,9 @@ func main() {
 	db := postgres.InitDb(dbConfig)
 	_ = db 
 
-	router.GET("/ping", func(c *gin.Context) {
-		c.JSON(200, gin.H{"message": "pong"})
-	})
+	// router.GET("/ping", func(c *gin.Context) {
+	// 	c.JSON(200, gin.H{"message": "pong"})
+	// })
 
 	router.Run(appConfig.Host + ":" + appConfig.Port)
 }
